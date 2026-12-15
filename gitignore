@@ -1,0 +1,7 @@
+target/
+out/
+.idea/
+*.iml
+src/.idea/
+src/out/
+dependency-reduced-pom.xml
